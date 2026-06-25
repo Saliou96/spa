@@ -11,7 +11,7 @@ import ContactSection from "./components/ContactSection.jsx";
 function App() {
 
   return (
-      <div className="min-h-screen bg-white overflow-x-hidden w-full">
+      <div className="min-h-screen bg-white overflow-x-hidden">
           <Navbar />
           <HeroSection />
           <AboutSection />
